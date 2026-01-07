@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>League of Legends</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <button class="hamburguesa" onclick="document.querySelector('.menu').classList.toggle('activo')">
+            <div></div>
+            <div></div>
+            <div></div>
+        </button>
+        <img src="img/lolimagen.png" alt="LoL Logo">
+        <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="campeones.html">Campeones</a></li>
+            <li><a href="guias.html">Guías</a></li>
+            <li><a href="contacto.html" class="activo">Contacto</a></li>
+        </ul>
+    </nav>
+     <div class="contenedor-contacto">
+        <h1 class="titulo-contacto">Contacto</h1>
+        <div class="tarjeta-autor">
+            <img src="img/IMG_1911.jpeg" alt="mi foto" class="foto-autor">
+            <div class="informacion-autor">
+                <h2>Antonio Zarza Carrascosa</h2>
+                <p><strong>Email:</strong> 9407431@alumnos.ufv.es</p>
+                <p><strong>Estudiante de desarrollo web en la universidad Francisco de Vitoria</strong></p>
+                <p>A veces me gusta programar, otras veces jugar. Se pueden hacer las dos yo creo, jajajaja.</p>
+            </div>
+        </div>
+        <div class="justificacion">
+            <h3>¿Por qué League of Legends?</h3>
+            <p>He elegido League of Legends como temática porque últimamente lo he estado jugando y me gusta bastante, a parte creo que elegir algo que te gusta para trabajar en ello es algo que te motiva a hacerlo mejor.</p>
+            <p>Siendo sincero, tampoco tenía muchas más ideas en mente. Aún así creo que he hecho un muy buen trabajo, en el que a parte he aprendido cosas sobre el videojuego que no sabía, como por ejemplo sobre el video del wardeo.</p>
+            <p>Si tuviese que volver a hacer el trabajo, a lo mejor lo haría sobre un centro cultural de un pueblo de la provincia de Soria, aunque como bien he dicho, el tema escogido me ha hecho el trabajo más interesante y ameno.</p>
+        </div>
+        <div class="contenedor-mapa">
+            <h3>Nuestra Ubicación</h3>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d235.2162429415962!2d-99.17247551730658!3d19.392525863216726!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1ff4abcb835a7%3A0xe9c42145a519f96e!2sRiot%20Games%20M%C3%A9xico!5e0!3m2!1ses!2ses!4v1767729586051!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>        
+        </div>
+        <div class="form-container">
+            <h3>Formulario de Contacto</h3>
+            <form id="contactForm" action="https://httpbin.org/post" method="POST">
+                <div class="form-group">
+                    <input type="text" id="nombre" name="nombre" placeholder=" " required>
+                    <label for="nombre">Nombre</label>
+                    <div class="mensaje-error">Este campo es obligatorio</div>
+                </div>
+
+                <div class="form-group">
+                    <input type="text" id="apellidos" name="apellidos" placeholder=" " required>
+                    <label for="apellidos">Apellidos</label>
+                    <div class="mensaje-error">Este campo es obligatorio</div>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder=" " required>
+                    <label for="email">Email</label>
+                    <div class="mensaje-error">Por favor, introduce un email válido</div>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" id="telefono" name="telefono" placeholder=" " pattern="[0-9]{9}" required>
+                    <label for="telefono">Teléfono (9 dígitos)</label>
+                    <div class="mensaje-error">Introduce un teléfono válido de 9 dígitos</div>
+                </div>
+                <button type="submit" class="form-submit">Enviar Formulario</button>
+            </form>
+        </div>
+    </div>
+    <div id="barraaceptacion">
+        <div id="contenedor-menu">
+            <p>Usamos cookies propias y de terceros para mejorar tu experiencia de navegación. Al continuar navegando, aceptas nuestra <a href="politica-cookies.html">Política de Cookies</a>.</p>
+            <input type="button" value="Aceptar">
+        </div>
+    </div>
+
+     <footer class="footer">
+        <div class="footer-links">
+            <a href="index.html">Inicio</a>
+            <a href="campeones.html">Campeones</a>
+            <a href="guias.html">Guías</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="https://www.leagueoflegends.com">Página oficial</a>
+        </div>
+        <p>&copy; 2026 League of Legends Fan Site</p>
+        <p>League of Legends es una marca registrada de Riot Games, Inc.</p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guías</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <button class="hamburguesa" onclick="document.querySelector('.menu').classList.toggle('activo')">
+            <div></div>
+            <div></div>
+            <div></div>
+        </button>
+        <img src="img/lolimagen.png" alt="LoL Logo">
+        <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="campeones.html">Campeones</a></li>
+            <li><a href="guias.html" class="activo">Guías</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+    <div class="contenedor-guias">
+        <h1 class="titulo-guias">Guías de League of Legends</h1>
+        <div class="seccion-multimedia video-seccion">
+            <div class="contenido-multimedia">
+                <iframe 
+                    id="video-youtube-1"
+                    width="560" 
+                    height="315" 
+                    src="https://www.youtube.com/embed/Elp1MSxLaIc?si=39aQXomkfVECKsvC&enablejsapi=1&mute=1" 
+                    title="YouTube video player" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="texto-multimedia">
+                <h2>Guía de Farmeo en Jungla</h2>
+                <p>Aprende las rutas óptimas de farmeo en la jungla para maximizar tu oro y experiencia. Esta guía te enseñará cómo limpiar los campamentos de forma eficiente, cuándo gankear y cómo mantener la presión en el mapa. Domina el arte del jungleo y conviértete en el jugador más influyente de tu equipo.</p>
+                <p>Descubre los secretos de los jugadores profesionales y lleva tu juego al siguiente nivel con técnicas avanzadas de pathing y control de objetivos.</p>
+            </div>
+        </div>
+        <div class="seccion-multimedia invertido">
+            <div class="contenido-multimedia">
+                <img src="img/tfight.jpg" alt="teamfights">
+            </div>
+            <div class="texto-multimedia">
+                <h2>Posicionamiento en Team Fights</h2>
+                <p>El posicionamiento es crucial en las peleas de equipo. Aprende dónde situarte según tu rol y cómo maximizar tu impacto en las team fights. Esta guía cubre conceptos fundamentales como el spacing, la línea de visión y el timing de habilidades.</p>
+                <p>Entiende las formaciones de equipo, cuándo iniciar una pelea y cómo proteger a tus carries mientras eliminas las amenazas enemigas. La diferencia entre la victoria y la derrota muchas veces está en el posicionamiento correcto.</p>
+            </div>
+        </div>
+        <div class="banner" id="banner">
+            <button class="cerrar-banner" onclick="cerrarBanner()">×</button>
+            <h3>¡ÚNETE A LA COMUNIDAD DE LOL!</h3>
+            <p>Accede a guías exclusivas, builds actualizadas y consejos de jugadores profesionales</p>
+        </div>
+        <div class="seccion-multimedia video-seccion">
+            <div class="contenido-multimedia">
+                <iframe 
+                    id="video-youtube-2"
+                    width="560" 
+                    height="315" 
+                    src="https://www.youtube.com/embed/UEczUT2y31Y?si=ebI1Sf6uj7Rm5y7v&enablejsapi=1&mute=1" 
+                    title="YouTube video player" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="texto-multimedia">
+                <h2>Control de Visión y Warding</h2>
+                <p>La visión es poder en League of Legends. Aprende dónde colocar wards estratégicos, cuándo comprar control wards y cómo negar la visión enemiga. Esta guía esencial te convertirá en un maestro del control del mapa.</p>
+                <p>Descubre los spots secretos de warding, aprende a trackear al jungla enemigo y mantén a tu equipo seguro con información valiosa del mapa. El control de visión puede cambiar el rumbo de la partida.</p>
+            </div>
+        </div>
+        <div class="seccion-multimedia invertido">
+            <div class="contenido-multimedia">
+                <img src="img/rot.jpg" alt="rotaciones">
+            </div>
+            <div class="texto-multimedia">
+                <h2>Macro Game y Rotaciones</h2>
+                <p>El macro game separa a los buenos jugadores de los grandes. Aprende cuándo presionar torres, cuándo farmear y cuándo buscar objetivos. Esta guía te enseñará a tomar decisiones estratégicas que ganan partidas.</p>
+                <p>Comprende el flujo de la partida, las ventanas de poder y cómo capitalizar las ventajas. Mejora tu toma de decisiones y lidera a tu equipo hacia la victoria con rotaciones inteligentes y control de objetivos.</p>
+            </div>
+        </div>
+    </div>
+    <div id="barraaceptacion">
+        <div id="contenedor-menu">
+            <p>Usamos cookies propias y de terceros para mejorar tu experiencia de navegación. Al continuar navegando, aceptas nuestra <a href="politica-cookies.html">Política de Cookies</a>.</p>
+            <input type="button" value="Aceptar">
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="index.html">Inicio</a>
+            <a href="campeones.html">Campeones</a>
+            <a href="guias.html">Guías</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="https://www.leagueoflegends.com">Página Oficial LoL</a>
+        </div>
+        <p>&copy; 2026 League of Legends Fan Site</p>
+        <p>League of Legends es una marca registrada de Riot Games, Inc.</p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

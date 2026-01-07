@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campeones</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <button class="hamburguesa" onclick="document.querySelector('.menu').classList.toggle('activo')">
+            <div></div>
+            <div></div>
+            <div></div>
+        </button>
+        <img src="img/lolimagen.png" alt="LoL Logo">
+        <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="campeones.html" class="activo">Campeones</a></li>
+            <li><a href="guias.html">Guías</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+    <div class="contenedor-galeria">
+        <h1 class="titulo-galeria">Campeones de League of Legends</h1>
+        <div class="filtros-galeria">
+            <button class="filtro-btn activo" data-filter="todos">Todos</button>
+            <button class="filtro-btn" data-filter="mago">Magos</button>
+            <button class="filtro-btn" data-filter="asesino">Asesinos</button>
+            <button class="filtro-btn" data-filter="tirador">Tiradores</button>
+            <button class="filtro-btn" data-filter="luchador">Luchadores</button>
+            <button class="filtro-btn" data-filter="tanque">Tanques</button>
+            <button class="filtro-btn" data-filter="soporte">Soportes</button>
+        </div>
+        <div class="galeria-grid" id="galeriaGrid"></div>
+    </div>
+    <div class="modal-galeria" id="modalGaleria">
+        <span class="cerrar-modal" id="cerrarModal">&times;</span>
+        <button class="nav-modal anterior" id="anteriorModal">‹</button>
+        <button class="nav-modal siguiente" id="siguienteModal">›</button>
+        <div class="contenido-modal">
+            <img id="imagenModal" src="" alt="">
+            <div class="info-modal">
+                <h2 id="nombreModal"></h2>
+                <p class="rol-modal" id="rolModal"></p>
+                <p class="descripcion-modal" id="descripcionModal"></p>
+            </div>
+        </div>
+    </div>
+    <div id="barraaceptacion">
+        <div id="contenedor-menu">
+            <p>Usamos cookies propias y de terceros para mejorar tu experiencia de navegación. Al continuar navegando, aceptas nuestra <a href="politica-cookies.html">Política de Cookies</a>.</p>
+            <input type="button" value="Aceptar">
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="index.html">Inicio</a>
+            <a href="campeones.html">Campeones</a>
+            <a href="guias.html">Guías</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="https://www.leagueoflegends.com">Página oficial</a>
+        </div>
+        <p>&copy; 2026 League of Legends Fan Site</p>
+        <p>League of Legends es una marca registrada de Riot Games, Inc.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <button class="hamburguesa" onclick="document.querySelector('.menu').classList.toggle('activo')">
+            <div></div>
+            <div></div>
+            <div></div>
+        </button>
+        <img src="img/lolimagen.png" alt="LoL Logo">
+        <ul class="menu">
+            <li><a href="index.html" class="activo">Inicio</a></li>
+            <li><a href="campeones.html">Campeones</a></li>
+            <li><a href="guias.html">Guías</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+    <div class="carrusel">
+        <div class="seguim-carrusel" id="seguim">
+            <div class="diapositiva-carrusel">
+                <img src="img/mapanavidadlol.jpg" alt="Navidad mapa">
+                <div class="superposicion-diapositiva"></div>
+                <div class="texto-diapositiva">
+                    <h1>Nuevo mapa de navidad</h1>
+                    <h3>Pruébalo estas navidades y consigue destruir el nexo navideño</h3>
+                </div>
+            </div>
+            <div class="diapositiva-carrusel">
+                <img src="img/katarinabattlequeen.jpg" alt="Katarina skin">
+                <div class="superposicion-diapositiva"></div>
+                <div class="texto-diapositiva">
+                    <h1>Mejor skin del año</h1>
+                    <h3>Katarina battle queen ha sido la skin más votada como favorita de este 2025</h3>
+                </div>
+            </div>
+            <div class="diapositiva-carrusel">
+                <img src="img/zaahen.jpg" alt="zaahen">
+                <div class="superposicion-diapositiva"></div>
+                <div class="texto-diapositiva">
+                    <h1>Nuevo campeón: Zaahen</h1>
+                    <h3>Conoce ya todas sus habilidades desbloqueándolo</h3>
+                </div>
+            </div>
+            <div class="diapositiva-carrusel">
+                <img src="img/lolesports.png" alt="Team">
+                <div class="superposicion-diapositiva"></div>
+                <div class="texto-diapositiva">
+                    <h1>T1 corona el mundial</h1>
+                    <h3>La victoria es de los reyes de corea otro año más</h3>
+                </div>
+            </div>
+        </div>
+        <button class="boton-carrusel anterior" onclick="moverDiapositiva(-1)">‹</button>
+        <button class="boton-carrusel siguiente" onclick="moverDiapositiva(1)">›</button>
+        <div class="indicadores-carrusel" id="indicadores"></div>
+    </div>
+    <section class="explicacion">
+        <div class="contenedor-explicacion">
+            <div class="texto-explicacion">
+                <h2>Bienvenido a la Grieta del Invocador</h2>
+                <p>Si todavía no has jugado nunca, te recomiendo que ni lo pruebes, porque puedes acabar reventando 4 ratones en tiempo récord. En cambio, si lo has conocido hace poco como yo, y te estás medio picando para mejorar, esta es tu página.</p>
+                <p>Entra en el universo de league of legends, donde la estrategia y la habilidad se encuentran en el campo de batalla más competitivo del mundo. Aquí encontrarás guías completas, análisis de campeones y las últimas noticias del competitivo.</p>
+                <p>Un campo de batalla donde se ponen a prueba tus habilidades estratégicas, tu capacidad de trabajo en equipo y tu dominio mecánico. Cada partida es única, cada decisión importa y cada jugador es importante para conseguir la victoria.</p>
+                <p>Desde su lanzamiento, League of Legends ha revolucionado el mundo de los videojuegos competitivos, creando una comunidad global apasionada que atrae a millones de espectadores en todo el mundo. Los mejores equipos del planeta se enfrentan por la gloria y el título de campeones mundiales.</p>
+            </div>
+            <div class="imagen-explicacion">
+                <img src="img/grieta.jpg" alt="grieta">
+            </div>
+        </div>
+    </section>
+    <section class="contenido-extra">
+        <div class="contenedor-explicacion">
+            <div class="imagen-explicacion">
+                <img src="img/comu.jpg" alt="comunidad">
+            </div>
+            <div class="texto-explicacion">
+                <h2>Únete a la Comunidad</h2>
+                <p>Forma parte de millones de jugadores alrededor del mundo. Comparte tus experiencias, aprende de los mejores y mejora constantemente tu nivel de juego.</p>
+                <p>Participa en nuestros foros, únete a torneos de la comunidad y conecta con jugadores de tu región. La Grieta nunca duerme, y siempre hay nuevos desafíos esperándote.</p>
+                <div class="estadisticas">
+                    <div class="elemento-estadistica">
+                        <h3>10M+</h3>
+                        <p>Jugadores Activos</p>
+                    </div>
+                    <div class="elemento-estadistica">
+                        <h3>160+</h3>
+                        <p>Campeones</p>
+                    </div>
+                    <div class="elemento-estadistica">
+                        <h3>24/7</h3>
+                        <p>Soporte</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="seccion-facebook">
+        <div class="contenedor-facebook">
+            <h2>Últimas Noticias de LoL</h2>
+            <div class="facebook-wrapper">
+                <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fukleagueoflegends%2Fposts%2Fpfbid0SUKppGJxX1uNxjahftatwK1giQuL2N7gaBAaZqrXVbojLjmzkYhc7ySJYHtfkhmql&show_text=true&width=500" width="500" height="978" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+            </div>
+        </div>
+    </section>
+    <div id="barraaceptacion">
+        <div id="contenedor-menu">
+            <p>Usamos cookies propias y de terceros para mejorar tu experiencia de navegación. Al continuar navegando, aceptas nuestra <a href="politica-cookies.html">Política de Cookies</a>.</p>
+            <input type="button" value="Aceptar">
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="index.html">Inicio</a>
+            <a href="campeones.html">Campeones</a>
+            <a href="guias.html">Guías</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="https://www.leagueoflegends.com">Página oficial</a>
+        </div>
+        <p>&copy; 2026 League of Legends Fan Site</p>
+        <p>League of Legends es una marca registrada de Riot Games, Inc.</p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
